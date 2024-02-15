@@ -1,0 +1,51 @@
+# Sección 1: Generalidades del proyecto
+
+## 1.1. Descripción del problema y su solución (software)
+[Hagan una breve descripción del problema que intentan resolver, acorde a los retos planteados durante las clases. Agregue el Tablero de visión del producto].
+
+## 1.2 Metodología y prácticas ágiles
+[Presente el marco ágil a utilizar y prácticas ágiles que puedan ser útiles al proyecto, justifique y explique cómo se van a utilizar].
+
+## 1.2. Personas y roles del proyecto
+[Presente el marco ágil a utilizar y prácticas ágiles que puedan ser útiles al proyecto, justifique y explique cómo se van a utilizar].
+
+## 1.3. Público objetivo y contexto
+[Realicen un diagrama de contexto incluyendo todas las personas que van a interactuar con el sistema; enuncien también los sistemas (hardware o software) con los que requiere interacción el sistema que se está construyendo. Para cada persona o sistema agregue una corta descripción de lo que harían en el sistema, por ejemplo, si fuera un sistema académico el área de admisiones se encargaría de configurar las entrevistas de admisión o fechas máxima de ingreso de calificaciones].
+
+## 1.4. Descripción del proceso de interacción
+[Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) y demás diagramas UML y el esquema preconceptual para detallar las interacciones que realiza cada tipo de usuario con el sistema que se construirá. Recuerde tener en cuenta los diferentes tipos de usuarios (por ejemplo: el estudiante/empleado no tiene el mismo flujo de actividades que tendrá el administrador).
+Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza la interacción con el sistema hasta que la finaliza? Estos también son llamados escenarios de uso de la aplicación. Para este primer ejercicio puede pensar en los más comunes].
+
+## 1.5. Glosario de Términos
+
+[Identifiquen e incluya una definición de los conceptos, términos o expresiones particulares para el problema que se está trabajando].
+
+# Sección 2: Determinación de necesidades
+
+## 2.1. Recolección de información
+
+[Apliquen una de las técnicas (asignada a cada equipo por la profesora o el monitor) para la Educción de Requisitos, planeen y ejecuten las sesiones de recolección de información y completen la información de la tabla por cada sesión. Las evidencias pueden ser capturas de pantalla, fotos, vídeos, actas. Nota: La interacción con el docente, cuando éste asume el rol de cliente o usuario también se cuenta, y debe ser incluido aquí].
+
+## 2.2. Exploración de antecedentes y aplicaciones similares
+
+[Identifiquen por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto. Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación de la que se está construyendo].
+
+# Sección 3: Visión de Producto, User Story Mapping y backlog de producto
+
+## 3.1. Visión de producto y User Story mapping
+
+[La visión de producto incluye una serie de actividades de co-creación las cuales están descritas en el Archivo de Excel Entrega1Visioning.xls inserten la imagen del User Story mapping para la aplicación que está diseñando el equipo]  
+
+## 3.2. Backlog de producto
+
+[Diligencien en la plataforma Azure Devops el backlog del producto. En esta sección adjunten una captura de pantalla del tablero trabajado, y también incluyan el enlace para poder acceder a dicho tablero. Se deben registrar mínimo 20 historias de usuario. Las historias de usuario que representen requisitos no funcionales deben tener alguna etiqueta, color que las diferencie (por ejemplo, en el nombre anteponer algo como HU NF)].
+
+# Sección 4: Sprint Backlog
+
+[Detalle las historias de usuario indicando sus condiciones de aceptación, el responsable dentro del equipo de desarrollo, las tareas puntuales que debe realizar para cumplir con cada historia de usuario. Adjunte una captura de pantalla del tablero trabajado, y también incluya el enlace para poder acceder a dicho tablero].
+
+[Al interior de cada historia de usuario del sprint se debe completar las condiciones de aceptación, los responsables, las fechas, etc. Condición de aceptación (Ejemplo): en caso de que el usuario no ingrese la información en un campo obligatorio, el sistema debe generar una alerta “Favor ingresar información válida en los campos obligatorios”, luego el usuario acepta el mensaje y en el formulario deben permanecer los datos previamente ingresados, resaltando con color rojo el primer campo obligatorio que está pendiente por llenar, y ubicándolo sobre este.].
+
+# Sección 5: Prototipos iniciales
+
+[Comiencen con el diseño de pantallas para atender el flujo del proceso indicado en secciones anteriores. Por cada actividad identificada en el diagrama de procesos, presenten la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe registrarse la primera vez que ingresa al sistema, presente la pantalla de registro. Si luego el usuario debe reportar el ingreso, entonces muestre la pantalla para reportar el ingreso. Es posible usar herramientas para diseño de prototipos o mockups, como balsamiq].
