@@ -14,7 +14,7 @@
 | Sebastian Herrera Beleño| sebasbeleno15@gmail.com | nn |
 | Carlos Esteban Villa Jimenez| esteban.villa@hotmail.com | nn |
 | Nicolás José Sánchez Mendoza| nicosm2004@gmail.com | nn |
-| Nicolas Tovar Almanza | ntovara@eafit.edu.co| nn |
+| Nicolás Tovar Almanza | ntovara@eafit.edu.co| nn |
 
 ## 1.3. Público objetivo y contexto
 [Realicen un diagrama de contexto incluyendo todas las personas que van a interactuar con el sistema; enuncien también los sistemas (hardware o software) con los que requiere interacción el sistema que se está construyendo. Para cada persona o sistema agregue una corta descripción de lo que harían en el sistema, por ejemplo, si fuera un sistema académico el área de admisiones se encargaría de configurar las entrevistas de admisión o fechas máxima de ingreso de calificaciones].
@@ -37,6 +37,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 |-----------|-----------|
 | Descripción de la técnica usada| Entrevista |
 | Evidencias de realización de la sesión| https://shorturl.at/dBRYZ |
+| Participantes de la sesión| Luis Miguel Marin, Nicolás Tovar Almanza y Sebastian Herrera Beleño |
 | Temas tratados| Se llevó a cabo una entrevista con Luis Miguel para comprender en detalle la problemática que enfrenta en el proceso de contratación de personal. Durante la entrevista, Luis Miguel describió los problemas actuales, incluidos los casos de fraude, las dificultades para verificar la autenticidad de la información proporcionada a los candidatos y los impactos negativos en la reputación de la empresa. También destacó la necesidad de una solución que garantice la veracidad de la información y reduzca el riesgo de fraudes. La entrevista proporcionó información valiosa que será utilizada para el diseño de la solución propuesta.|
 | Conflictos presentados |  Durante la entrevista, surgió un conflicto en cuanto a la importancia de cada uno de los canales de comunicación de los candidatos. Mientras que algunos candidatos preferían utilizar plataformas de mensajería instantánea para comunicarse de manera más rápida y directa, otros consideraban que el correo electrónico era más adecuado para comunicaciones formales y documentación relevante. Este conflicto refleja la diversidad de preferencias entre los candidatos y destaca la necesidad de una solución que pueda gestionar eficazmente múltiples canales de comunicación.| 
 | Conclusiones de la sesión | Se acordó comenzar a buscar posibles soluciones al problema identificado, centrándose en garantizar la veracidad de la información y reducir el riesgo de fraudes en el proceso de contratación. Se estableció la importancia de considerar las preferencias de comunicación de los candidatos en el diseño de la solución. |
