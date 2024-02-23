@@ -1,7 +1,11 @@
 # Sección 1: Generalidades del proyecto
 
 ## 1.1. Descripción del problema y su solución (software)
-[Hagan una breve descripción del problema que intentan resolver, acorde a los retos planteados durante las clases. Agregue el Tablero de visión del producto].
+En el proceso de búsqueda de empleo, los candidatos pueden ser víctimas de fraudes y estafas en diversos canales de comunicación, como email, WhatsApp, redes sociales, SMS, llamadas, notificaciones de aplicaciones y notificaciones del navegador. Los estafadores se hacen pasar por reclutadores legítimos, como Magneto, para engañar a los solicitantes y obtener información personal o dinero de ellos.
+
+Para abordar esta problemática, se propone desarrollar una aplicación que utilice un enfoque de omnicanalidad. La aplicación, llamada Hire Secure, verificará la autenticidad de los canales de comunicación asociados con Magneto y otros reclutadores legítimos. Utilizando tecnologías como JWT para generar códigos de un solo uso y una base de datos de números reportados como estafa, Hire Secure permitirá a los usuarios verificar la identidad de los canales de comunicación de Magneto antes de interactuar con ellos.
+
+Al integrar la verificación en múltiples canales, incluidos email, WhatsApp, redes sociales, SMS, llamadas, notificaciones de aplicaciones y notificaciones del navegador, Hire Secure ofrecerá una solución completa y segura para proteger a los candidatos contra fraudes y estafas en el proceso de búsqueda de empleo. La aplicación aumentará la confianza de los usuarios al ofrecer un canal de validación de contacto fácil y rápido de usar en todos los canales de comunicación relevantes
 
 ![Product Vision Board Brainstorm](https://github.com/FoxntaU/HireSecure/assets/140737499/2ce56327-91c7-4d78-b99d-52dc38af184a)
 
