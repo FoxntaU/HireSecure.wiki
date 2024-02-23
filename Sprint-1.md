@@ -3,6 +3,8 @@
 ## 1.1. Descripción del problema y su solución (software)
 [Hagan una breve descripción del problema que intentan resolver, acorde a los retos planteados durante las clases. Agregue el Tablero de visión del producto].
 
+![Product Vision Board Brainstorm](https://github.com/FoxntaU/HireSecure/assets/140737499/2ce56327-91c7-4d78-b99d-52dc38af184a)
+
 ## 1.2 Metodología y prácticas ágiles
 [Presente el marco ágil a utilizar y prácticas ágiles que puedan ser útiles al proyecto, justifique y explique cómo se van a utilizar].
 
