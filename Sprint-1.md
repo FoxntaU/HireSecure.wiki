@@ -30,17 +30,17 @@ Al integrar la verificación en múltiples canales, incluidos email, WhatsApp, r
 Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza la interacción con el sistema hasta que la finaliza? Estos también son llamados escenarios de uso de la aplicación. Para este primer ejercicio puede pensar en los más comunes].
 
 ## 1.5. Glosario de Términos
-
-Empleador: Persona u organización que contrata a trabajadores para realizar un trabajo a cambio de un salario u otra forma de compensación.
-Candidato: Persona que busca empleo y se postula para ocupar un puesto de trabajo en una organización.
-Entidad empleadora: Organización que contrata los servicios de una empresa externa para realizar determinadas tareas o servicios en su nombre.
-Medios de comunicación: Canales o plataformas a través de los cuales se transmiten mensajes e información, como correo electrónico, WhatsApp, redes sociales, SMS, llamadas, notificaciones de aplicaciones y notificaciones del navegador.
-Post: Publicación o mensaje en una red social, foro u otra plataforma en línea.
-Fraude: Engaño realizado con la intención de obtener un beneficio ilícito o perjudicar a otra persona u organización.
-Estafador: Persona que comete fraudes o engaños para obtener beneficios ilícitos, normalmente mediante el uso de engaños o artimañas.
-Reportes: Documentos o informes que contienen información detallada sobre un tema específico, como incidentes de fraude o actividades sospechosas.
-Seguridad: Conjunto de medidas y acciones destinadas a proteger la información y los sistemas de una organización contra accesos no autorizados, daños o fraudes.
-Verificación: Acción de confirmar la autenticidad o validez de algo, como la verificación de la identidad de un reclutador legítimo en el proceso de contratación.
+- Plataforma de empleo: Un servicio en línea diseñado para conectar a empresas y empleadores con personas que buscan empleo, estas plataformas ofrecen una amplia gama de herramientas y funciones para facilitar la búsqueda y aplicación de empleo, como la publicación de ofertas laborales, la creación de perfiles profesionales, la comunicación entre empleadores y candidatos, y la gestión de procesos de contratación.
+- Empleador: Persona u organización que contrata a trabajadores para realizar un trabajo a cambio de un salario u otra forma de compensación.
+- Candidato: Persona que busca empleo y se postula para ocupar un puesto de trabajo en una organización.
+- Entidad empleadora: Organización que contrata los servicios de una empresa externa para realizar determinadas tareas o servicios en su nombre.
+- Medios de comunicación: Canales o plataformas a través de los cuales se transmiten mensajes e información, como correo electrónico, WhatsApp, redes sociales, SMS, llamadas, notificaciones de aplicaciones y notificaciones del navegador.
+- Post: Publicación o mensaje en una red social, foro u otra plataforma en línea.
+- Fraude: Engaño realizado con la intención de obtener un beneficio ilícito o perjudicar a otra persona u organización.
+- Estafador: Persona que comete fraudes o engaños para obtener beneficios ilícitos, normalmente mediante el uso de engaños o artimañas.
+- Reportes: Documentos o informes que contienen información detallada sobre un tema específico, como incidentes de fraude o actividades sospechosas.
+- Seguridad: Conjunto de medidas y acciones destinadas a proteger la información y los sistemas de una organización contra accesos no autorizados, daños o fraudes.
+- Verificación: Acción de confirmar la autenticidad o validez de algo, como la verificación de la identidad de un reclutador legítimo en el proceso de contratación.
 
 # Sección 2: Determinación de necesidades
 
