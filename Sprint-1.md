@@ -16,10 +16,10 @@ Al integrar la verificación en múltiples canales, incluidos email, WhatsApp, r
 
 | Persona | Contacto | Rol |
 |-----------|-----------|-----------|
-| Sebastian Herrera Beleño| sebasbeleno15@gmail.com | nn |
-| Carlos Esteban Villa Jimenez| esteban.villa@hotmail.com | nn |
-| Nicolás José Sánchez Mendoza| nicosm2004@gmail.com | nn |
-| Nicolás Tovar Almanza | ntovara@eafit.edu.co| nn |
+| Sebastian Herrera Beleño| sebasbeleno15@gmail.com | Scrum Master |
+| Carlos Esteban Villa Jimenez| esteban.villa@hotmail.com | Tester |
+| Nicolás José Sánchez Mendoza| nicosm2004@gmail.com | Desarrollador Backend |
+| Nicolás Tovar Almanza | ntovara@eafit.edu.co| Desarrollador Frontend |
 
 ## 1.3. Público objetivo y contexto (ESTEBAN VILLA)
 [Realicen un diagrama de contexto incluyendo todas las personas que van a interactuar con el sistema; enuncien también los sistemas (hardware o software) con los que requiere interacción el sistema que se está construyendo. Para cada persona o sistema agregue una corta descripción de lo que harían en el sistema, por ejemplo, si fuera un sistema académico el área de admisiones se encargaría de configurar las entrevistas de admisión o fechas máxima de ingreso de calificaciones].
