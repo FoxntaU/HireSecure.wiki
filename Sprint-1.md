@@ -17,7 +17,7 @@ Al integrar la verificación en múltiples canales, incluidos email, WhatsApp, r
 | Persona | Contacto | Rol |
 |-----------|-----------|-----------|
 | Sebastian Herrera Beleño| sebasbeleno15@gmail.com | Scrum Master |
-| Carlos Esteban Villa Jimenez| esteban.villa@hotmail.com | Tester |
+| Carlos Esteban Villa Jimenez| esteban.villa@hotmail.com | Analista de Pruebas |
 | Nicolás José Sánchez Mendoza| nicosm2004@gmail.com | Desarrollador Backend |
 | Nicolás Tovar Almanza | ntovara@eafit.edu.co| Desarrollador Frontend |
 
