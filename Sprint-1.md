@@ -29,9 +29,18 @@ Al integrar la verificación en múltiples canales, incluidos email, WhatsApp, r
 [Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) y demás diagramas UML y el esquema preconceptual para detallar las interacciones que realiza cada tipo de usuario con el sistema que se construirá. Recuerde tener en cuenta los diferentes tipos de usuarios (por ejemplo: el estudiante/empleado no tiene el mismo flujo de actividades que tendrá el administrador).
 Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza la interacción con el sistema hasta que la finaliza? Estos también son llamados escenarios de uso de la aplicación. Para este primer ejercicio puede pensar en los más comunes].
 
-## 1.5. Glosario de Términos (Nicolas Tovar)
+## 1.5. Glosario de Términos
 
-[Identifiquen e incluya una definición de los conceptos, términos o expresiones particulares para el problema que se está trabajando].
+Empleador: Persona u organización que contrata a trabajadores para realizar un trabajo a cambio de un salario u otra forma de compensación.
+Candidato: Persona que busca empleo y se postula para ocupar un puesto de trabajo en una organización.
+Entidad empleadora: Organización que contrata los servicios de una empresa externa para realizar determinadas tareas o servicios en su nombre.
+Medios de comunicación: Canales o plataformas a través de los cuales se transmiten mensajes e información, como correo electrónico, WhatsApp, redes sociales, SMS, llamadas, notificaciones de aplicaciones y notificaciones del navegador.
+Post: Publicación o mensaje en una red social, foro u otra plataforma en línea.
+Fraude: Engaño realizado con la intención de obtener un beneficio ilícito o perjudicar a otra persona u organización.
+Estafador: Persona que comete fraudes o engaños para obtener beneficios ilícitos, normalmente mediante el uso de engaños o artimañas.
+Reportes: Documentos o informes que contienen información detallada sobre un tema específico, como incidentes de fraude o actividades sospechosas.
+Seguridad: Conjunto de medidas y acciones destinadas a proteger la información y los sistemas de una organización contra accesos no autorizados, daños o fraudes.
+Verificación: Acción de confirmar la autenticidad o validez de algo, como la verificación de la identidad de un reclutador legítimo en el proceso de contratación.
 
 # Sección 2: Determinación de necesidades
 
