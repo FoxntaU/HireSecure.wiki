@@ -60,7 +60,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 | Encuentro |Sesión # 002, Fecha: 19/02/2024 |
 |-----------|-----------|
 | Descripción de la técnica usada| Chat en grupo |
-| Evidencias de realización de la sesión| Capturas de pantalla del grupo de WhatsApp  |
+| Evidencias de realización de la sesión| ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/c782b700-d4f9-4302-b09b-189da9c95bb5)  |
 | Temas tratados| Elección de la plataforma para alojar el proyecto y la documentación |
 | Conflictos presentados | Uso de GitHub vs. uso de Azure DevOps | 
 | Conclusiones de la sesión | Decisión de utilizar GitHub como plataforma principal | 
