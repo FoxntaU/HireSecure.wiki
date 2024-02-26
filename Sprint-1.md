@@ -37,8 +37,6 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 
 ## 2.1. Recolección de información
 
-## 2.1. Recolección de información
-
 | Encuentro |Sesión # 001, Fecha: 15/02/2024 |
 |-----------|-----------|
 | Descripción de la técnica usada| Entrevista |
