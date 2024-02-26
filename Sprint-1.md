@@ -59,7 +59,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 
 | Encuentro |Sesión # 002, Fecha: 19/02/2024 |
 |-----------|-----------|
-| Descripción de la técnica usada| Chat en grupo |
+| Descripción de la técnica usada| Llamada grupal |
 | Evidencias de realización de la sesión| ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/c782b700-d4f9-4302-b09b-189da9c95bb5)  |
 | Participantes de la sesión| Sebastian Herrera Beleño, Carlos Esteban Villa Jimenez, Nicolás Tovar Almanza y Nicolás José Sánchez Mendoza  |
 | Temas tratados| Se analizaron las opciones de GitHub y Azure DevOps en términos de facilidad de uso, integración con herramientas existentes, capacidad de seguimiento de problemas y colaboración en equipo. |
