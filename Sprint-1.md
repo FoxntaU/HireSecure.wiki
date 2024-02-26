@@ -70,16 +70,6 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 | Encuentro |Sesión # 003, Fecha: 21/02/2024 |
 |-----------|-----------|
 | Descripción de la técnica usada| Llamada grupal |
-| Evidencias de realización de la sesión| ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/c782b700-d4f9-4302-b09b-189da9c95bb5)  |
-| Participantes de la sesión| Sebastian Herrera Beleño, Carlos Esteban Villa Jimenez, Nicolás Tovar Almanza y Nicolás José Sánchez Mendoza  |
-| Temas tratados| Se analizaron las opciones de GitHub y Azure DevOps en términos de facilidad de uso, integración con herramientas existentes, capacidad de seguimiento de problemas y colaboración en equipo. |
-| Conflictos presentados | Mientras que algunos miembros del equipo preferían Azure DevOps por su integración con otras herramientas de Microsoft y su integración con Azure, otros preferían GitHub debido a su amplia adopción en la industria y su facilidad de uso. | 
-| Conclusiones de la sesión |  El equipo llegó a la conclusión de utilizar GitHub como plataforma principal para alojar el proyecto y la documentación. Se decidió que GitHub ofrecía una mayor flexibilidad y facilidad de integración con las herramientas existentes del equipo. | 
-| Información recopilada | Se acordó recopilar los correos electrónicos de los miembros del equipo para proceder con la creación del proyecto en GitHub y establecer las configuraciones necesarias para comenzar a trabajar en la plataforma. | 
-
-| Encuentro |Sesión # 003, Fecha: 21/02/2024 |
-|-----------|-----------|
-| Descripción de la técnica usada| Llamada grupal |
 | Evidencias de realización de la sesión|   |
 | Participantes de la sesión| Sebastian Herrera Beleño, Carlos Esteban Villa Jimenez, Nicolás Tovar Almanza y Nicolás José Sánchez Mendoza  |
 | Temas tratados| Definición de la estructura y metodología para la creación del User Story Mapping, incluyendo la identificación de roles de usuario, acciones clave y objetivos del sistema. Se discutieron las herramientas a utilizar para la elaboración del mapa de historias de usuario. |
