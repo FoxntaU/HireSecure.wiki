@@ -57,15 +57,14 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 | Información recopilada | Durante la sesión se indagó y se conoció que los canales de comunicación utilizados por los candidatos son los siguientes: Email, Whatsapp, Redes sociales, SMS, Llamadas, Notificaciones de aplicación y Notificaciones del navegador. Estos canales representan diversas formas en las que los candidatos pueden interactuar durante el proceso de contratación. ademas de la importancia, como poder empezar a indagar posibles soluciones |
 
 
-| Encuentro |Sesión # XXX, Fecha: XXX |
+| Encuentro |Sesión # 002, Fecha: 19/02/2024 |
 |-----------|-----------|
-| Descripción de la técnica usada| |
-| Evidencias de realización de la sesión|  |
-| Temas tratados| |
-| Conflictos presentados | | 
-| Conclusiones de la sesión | | 
-| Información recopilada | | 
-
+| Descripción de la técnica usada| Chat en grupo |
+| Evidencias de realización de la sesión| Capturas de pantalla del grupo de WhatsApp  |
+| Temas tratados| Elección de la plataforma para alojar el proyecto y la documentación |
+| Conflictos presentados | Uso de GitHub vs. uso de Azure DevOps | 
+| Conclusiones de la sesión | Decisión de utilizar GitHub como plataforma principal | 
+| Información recopilada | Recopilación de correos electrónicos para la creación del proyecto en GitHub | 
 
 
 [Apliquen una de las técnicas (asignada a cada equipo por la profesora o el monitor) para la Educción de Requisitos, planeen y ejecuten las sesiones de recolección de información y completen la información de la tabla por cada sesión. Las evidencias pueden ser capturas de pantalla, fotos, vídeos, actas. Nota: La interacción con el docente, cuando éste asume el rol de cliente o usuario también se cuenta, y debe ser incluido aquí].
