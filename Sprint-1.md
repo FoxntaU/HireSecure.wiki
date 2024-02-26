@@ -13,7 +13,6 @@ Al integrar la verificación en múltiples canales, incluidos email, WhatsApp, r
 [Presente el marco ágil a utilizar y prácticas ágiles que puedan ser útiles al proyecto, justifique y explique cómo se van a utilizar].
 
 ## 1.2. Personas y roles del proyecto
-[Presente el marco ágil a utilizar y prácticas ágiles que puedan ser útiles al proyecto, justifique y explique cómo se van a utilizar].
 
 | Persona | Contacto | Rol |
 |-----------|-----------|-----------|
