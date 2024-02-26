@@ -61,10 +61,10 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 |-----------|-----------|
 | Descripción de la técnica usada| Chat en grupo |
 | Evidencias de realización de la sesión| ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/c782b700-d4f9-4302-b09b-189da9c95bb5)  |
-| Temas tratados| Elección de la plataforma para alojar el proyecto y la documentación |
-| Conflictos presentados | Uso de GitHub vs. uso de Azure DevOps | 
-| Conclusiones de la sesión | Decisión de utilizar GitHub como plataforma principal | 
-| Información recopilada | Recopilación de correos electrónicos para la creación del proyecto en GitHub | 
+| Temas tratados| Se analizaron las opciones de GitHub y Azure DevOps en términos de facilidad de uso, integración con herramientas existentes, capacidad de seguimiento de problemas y colaboración en equipo. |
+| Conflictos presentados | Mientras que algunos miembros del equipo preferían Azure DevOps por su integración con otras herramientas de Microsoft y su integración con Azure, otros preferían GitHub debido a su amplia adopción en la industria y su facilidad de uso. | 
+| Conclusiones de la sesión |  El equipo llegó a la conclusión de utilizar GitHub como plataforma principal para alojar el proyecto y la documentación. Se decidió que GitHub ofrecía una mayor flexibilidad y facilidad de integración con las herramientas existentes del equipo. | 
+| Información recopilada | Se acordó recopilar los correos electrónicos de los miembros del equipo para proceder con la creación del proyecto en GitHub y establecer las configuraciones necesarias para comenzar a trabajar en la plataforma. | 
 
 
 [Apliquen una de las técnicas (asignada a cada equipo por la profesora o el monitor) para la Educción de Requisitos, planeen y ejecuten las sesiones de recolección de información y completen la información de la tabla por cada sesión. Las evidencias pueden ser capturas de pantalla, fotos, vídeos, actas. Nota: La interacción con el docente, cuando éste asume el rol de cliente o usuario también se cuenta, y debe ser incluido aquí].
