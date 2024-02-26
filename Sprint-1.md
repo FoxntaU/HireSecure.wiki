@@ -61,6 +61,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 |-----------|-----------|
 | Descripción de la técnica usada| Chat en grupo |
 | Evidencias de realización de la sesión| ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/c782b700-d4f9-4302-b09b-189da9c95bb5)  |
+| Participantes de la sesión| Sebastian Herrera Beleño, Carlos Esteban Villa Jimenez, Nicolás Tovar Almanza y Nicolás José Sánchez Mendoza  |
 | Temas tratados| Se analizaron las opciones de GitHub y Azure DevOps en términos de facilidad de uso, integración con herramientas existentes, capacidad de seguimiento de problemas y colaboración en equipo. |
 | Conflictos presentados | Mientras que algunos miembros del equipo preferían Azure DevOps por su integración con otras herramientas de Microsoft y su integración con Azure, otros preferían GitHub debido a su amplia adopción en la industria y su facilidad de uso. | 
 | Conclusiones de la sesión |  El equipo llegó a la conclusión de utilizar GitHub como plataforma principal para alojar el proyecto y la documentación. Se decidió que GitHub ofrecía una mayor flexibilidad y facilidad de integración con las herramientas existentes del equipo. | 
