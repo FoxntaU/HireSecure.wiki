@@ -85,7 +85,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 | Temas tratados| Creación y refinamiento de las historias de usuario basadas en el User Story Mapping previamente elaborado. Se discutieron los criterios de aceptación, prioridades y dependencias entre las historias de usuario. |
 | Conflictos presentados | Se generaron discusiones en torno a la priorización de las historias de usuario y los criterios de aceptación de cada una. Hubo diferentes puntos de vista sobre la importancia relativa de cada historia y cómo se alineaban con los objetivos del proyecto. | 
 | Conclusiones de la sesión |  Se definieron las historias de usuario principales que formarán parte del backlog inicial del proyecto, junto con sus criterios de aceptación. Se estableció un orden de prioridad basado en la importancia y la complejidad de cada historia.| 
-| Información recopilada | Se recopilaron las historias de usuario elaboradas durante la sesión, así como los criterios de aceptación y las notas adicionales de cada una. Se acordó realizar una revisión final antes de iniciar el desarrollo para asegurar la coherencia y completitud del backlog. | 
+| Información recopilada | Se recopilaron las historias de usuario elaboradas durante la sesión, así como los criterios de aceptación y las notas adicionales de cada una. Se acordó realizar la completitud del backlog en GitHub. | 
 
 | Encuentro |Sesión # 005, Fecha: 21/02/2024 |
 |-----------|-----------|
