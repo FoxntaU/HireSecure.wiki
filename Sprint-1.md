@@ -107,7 +107,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 
 ## 3.1. Visión de producto y User Story mapping 
 
-![image](https://github.com/FoxntaU/HireSecure/assets/140737499/2eb80b47-2c3b-4e23-9560-ae13cb06a6f2)
+![image](https://github.com/FoxntaU/HireSecure/assets/140737499/0a92bfa4-24d3-44e0-8fe3-c74efae89afe)
  
 
 ## 3.2. Backlog de producto (Nicolas Tovar)
