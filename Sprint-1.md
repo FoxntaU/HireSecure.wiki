@@ -118,6 +118,9 @@ En este enlace se encuentra el backlog del producto, que es una lista de histori
 
 Se puede ver visualmente el progreso y la planificación del proyecto. Este tablero muestra las historias de usuario y tareas en diferentes columnas según su estado (por hacer, en progreso, completado, etc.), lo que facilita el seguimiento y la gestión del proyecto. ]
 
+![image](https://github.com/FoxntaU/HireSecure/assets/140737499/09e2debc-3739-4b97-8d7c-fae9042cbca7)
+![image](https://github.com/FoxntaU/HireSecure/assets/140737499/cd56b11d-ac8c-405c-b556-575e92e9ca40)
+
 en el siguiente enlace se encuentra el backlog https://github.com/users/FoxntaU/projects/1
 
 # Sección 4: Sprint Backlog (Todos)
