@@ -107,7 +107,9 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 
 ## 3.1. Visión de producto y User Story mapping 
 
-[La visión de producto incluye una serie de actividades de co-creación las cuales están descritas en el Archivo de Excel Entrega1Visioning.xls inserten la imagen del User Story mapping para la aplicación que está diseñando el equipo]  
+
+![image](https://github.com/FoxntaU/HireSecure/assets/140737499/15fc41b2-5f64-4a61-a033-175c8b96bf7d)
+ 
 
 ## 3.2. Backlog de producto (Nicolas Tovar)
 
