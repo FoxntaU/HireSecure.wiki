@@ -97,8 +97,6 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 | Conclusiones de la sesión |  La asignacion de tareas es importante para lograr hacer un entregable sin faltantes y dar cumplimiento a los estandares pedidos en el sprint | 
 | Información recopilada | Estimacion de fechas para cada tarea faltante con una fecha para la revision final del sprint | 
 
-[Apliquen una de las técnicas (asignada a cada equipo por la profesora o el monitor) para la Educción de Requisitos, planeen y ejecuten las sesiones de recolección de información y completen la información de la tabla por cada sesión. Las evidencias pueden ser capturas de pantalla, fotos, vídeos, actas. Nota: La interacción con el docente, cuando éste asume el rol de cliente o usuario también se cuenta, y debe ser incluido aquí].
-
 ## 2.2. Exploración de antecedentes y aplicaciones similares (Nicolas Sanchez)
 
 [Identifiquen por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto. Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación de la que se está construyendo].
