@@ -73,19 +73,29 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 | Evidencias de realización de la sesión|   |
 | Participantes de la sesión| Sebastian Herrera Beleño, Carlos Esteban Villa Jimenez, Nicolás Tovar Almanza y Nicolás José Sánchez Mendoza  |
 | Temas tratados| Definición de la estructura y metodología para la creación del User Story Mapping, incluyendo la identificación de roles de usuario, acciones clave y objetivos del sistema. Se discutieron las herramientas a utilizar para la elaboración del mapa de historias de usuario. |
-| Conflictos presentados | Mientras que algunos miembros del equipo preferían Azure DevOps por su integración con otras herramientas de Microsoft y su integración con Azure, otros preferían GitHub debido a su amplia adopción en la industria y su facilidad de uso. | 
+| Conflictos presentados | Durante la sesión surgieron discrepancias en la definición de las épicas, usuarios de la problemática, actividades y tareas que formarían parte del User Story Mapping. Se generó un debate constructivo para llegar a un consenso sobre estos aspectos. | 
 | Conclusiones de la sesión |  Se acordó utilizar una herramienta de diagramación en línea para crear el User Story Mapping, con la participación activa de todos los miembros del equipo. Se asignaron responsabilidades para la elaboración inicial del mapa y se estableció un plazo para su revisión y ajuste.| 
 | Información recopilada | Se recopilaron las ideas principales y los requisitos iniciales para la creación del User Story Mapping, así como las preferencias de herramientas y metodologías por parte de los miembros del equipo. | 
 
-| Encuentro |Sesión # 003, Fecha: 21/02/2024 |
+| Encuentro |Sesión # 004, Fecha: 21/02/2024 |
 |-----------|-----------|
 | Descripción de la técnica usada| Llamada grupal |
 | Evidencias de realización de la sesión|   |
 | Participantes de la sesión| Sebastian Herrera Beleño, Carlos Esteban Villa Jimenez, Nicolás Tovar Almanza y Nicolás José Sánchez Mendoza  |
 | Temas tratados| Creación y refinamiento de las historias de usuario basadas en el User Story Mapping previamente elaborado. Se discutieron los criterios de aceptación, prioridades y dependencias entre las historias de usuario. |
-| Conflictos presentados | Mientras que algunos miembros del equipo preferían Azure DevOps por su integración con otras herramientas de Microsoft y su integración con Azure, otros preferían GitHub debido a su amplia adopción en la industria y su facilidad de uso. | 
+| Conflictos presentados | Se generaron discusiones en torno a la priorización de las historias de usuario y los criterios de aceptación de cada una. Hubo diferentes puntos de vista sobre la importancia relativa de cada historia y cómo se alineaban con los objetivos del proyecto. | 
 | Conclusiones de la sesión |  Se definieron las historias de usuario principales que formarán parte del backlog inicial del proyecto, junto con sus criterios de aceptación. Se estableció un orden de prioridad basado en la importancia y la complejidad de cada historia.| 
 | Información recopilada | Se recopilaron las historias de usuario elaboradas durante la sesión, así como los criterios de aceptación y las notas adicionales de cada una. Se acordó realizar una revisión final antes de iniciar el desarrollo para asegurar la coherencia y completitud del backlog. | 
+
+| Encuentro |Sesión # 005, Fecha: 21/02/2024 |
+|-----------|-----------|
+| Descripción de la técnica usada| Chat grupal |
+| Evidencias de realización de la sesión|   |
+| Participantes de la sesión| Sebastian Herrera Beleño, Carlos Esteban Villa Jimenez, Nicolás Tovar Almanza y Nicolás José Sánchez Mendoza  |
+| Temas tratados| Revisión de los puntos faltantes del sprint actual, identificación de tareas pendientes, asignación de responsabilidades y estimación de tiempos para la finalización de las tareas restantes. |
+| Conflictos presentados | Se identificaron varios puntos que aún no se habían completado, especialmente en lo que respecta a la documentación faltante. Esto incluye ejemplos de aplicaciones actuales, diagramas UML y prototipos que son necesarios para completar el sprint. El objetivo era asignar estas tareas específicas a los participantes del equipo, asegurando que cada uno tenga una tarea clara y definida para avanzar en la finalización del sprint. | 
+| Conclusiones de la sesión |  La asignacion de tareas es importante para lograr hacer un entregable sin faltantes y dar cumplimiento a los estandares pedidos en el sprint | 
+| Información recopilada | Estimacion de fechas para cada tarea faltante con una fecha para la revision final del sprint | 
 
 [Apliquen una de las técnicas (asignada a cada equipo por la profesora o el monitor) para la Educción de Requisitos, planeen y ejecuten las sesiones de recolección de información y completen la información de la tabla por cada sesión. Las evidencias pueden ser capturas de pantalla, fotos, vídeos, actas. Nota: La interacción con el docente, cuando éste asume el rol de cliente o usuario también se cuenta, y debe ser incluido aquí].
 
