@@ -112,15 +112,19 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/37f993df-5874-4a78-945e-20e3ecd1b1d4)
  
 
-## 3.2. Backlog de producto (Nicolas Tovar)
+## 3.2. Backlog de producto 
 
-[Diligencien en la plataforma Azure Devops el backlog del producto. En esta sección adjunten una captura de pantalla del tablero trabajado, y también incluyan el enlace para poder acceder a dicho tablero. Se deben registrar mínimo 20 historias de usuario. Las historias de usuario que representen requisitos no funcionales deben tener alguna etiqueta, color que las diferencie (por ejemplo, en el nombre anteponer algo como HU NF)].
+En este enlace se encuentra el backlog del producto, que es una lista de historias de usuario y tareas que describen las funcionalidades y requisitos del producto que se está desarrollando. Este backlog incluye detalles como la descripción de cada historia de usuario, los criterios de aceptación, la prioridad y la estimación de esfuerzo.
+
+Se puede ver visualmente el progreso y la planificación del proyecto. Este tablero muestra las historias de usuario y tareas en diferentes columnas según su estado (por hacer, en progreso, completado, etc.), lo que facilita el seguimiento y la gestión del proyecto. ]
+
+en el siguiente enlace se encuentra el backlog https://github.com/users/FoxntaU/projects/1
 
 # Sección 4: Sprint Backlog (Todos)
 
 [Detalle las historias de usuario indicando sus condiciones de aceptación, el responsable dentro del equipo de desarrollo, las tareas puntuales que debe realizar para cumplir con cada historia de usuario. Adjunte una captura de pantalla del tablero trabajado, y también incluya el enlace para poder acceder a dicho tablero].
 
-[Al interior de cada historia de usuario del sprint se debe completar las condiciones de aceptación, los responsables, las fechas, etc. Condición de aceptación (Ejemplo): en caso de que el usuario no ingrese la información en un campo obligatorio, el sistema debe generar una alerta “Favor ingresar información válida en los campos obligatorios”, luego el usuario acepta el mensaje y en el formulario deben permanecer los datos previamente ingresados, resaltando con color rojo el primer campo obligatorio que está pendiente por llenar, y ubicándolo sobre este.].
+[Al interior de cada historia de usuario del sprint se debe completar las condiciones de aceptación, los responsables, las fechas, etc. Condición de aceptación (Ejemplo): en caso de que el usuario no ingrese la información en un campo obligatorio, el sistema debe generar una alerta “Favor ingresar información válida en los campos obligatorios”, luego el usuario acepta el mensaje y en el formulario deben permanecer los datos previamente ingresados, resaltando con color rojo el primer campo obligatorio que está pendiente por llenar, y ubicándolo sobre este.]
 
 # Sección 5: Prototipos iniciales (Sebastian Herrera)
 
