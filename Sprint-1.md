@@ -116,7 +116,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 
 En el siguiente enlace https://github.com/users/FoxntaU/projects/1 se encuentra el backlog del producto, en donde estan ordenadas todas las historias de usuario por cada sprint y tareas que describen las funcionalidades y requisitos del producto que se está desarrollando. Este backlog incluye detalles como la descripción de cada historia de usuario, los criterios de aceptación, la prioridad y la estimación de esfuerzo.
 
-Se puede ver visualmente el progreso y la planificación del proyecto. Este tablero muestra las historias de usuario y tareas en diferentes columnas según su estado (por hacer, en progreso, completado, etc.), lo que facilita el seguimiento y la gestión del proyecto. 
+Se puede ver visualmente el progreso y la planificación del proyecto. Este tablero muestra las historias de usuario y tareas en diferentes columnas según su estado (por hacer, en progreso, y completado), lo que facilita el seguimiento y la gestión del proyecto. 
 
 ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/09e2debc-3739-4b97-8d7c-fae9042cbca7)
 ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/cd56b11d-ac8c-405c-b556-575e92e9ca40)
