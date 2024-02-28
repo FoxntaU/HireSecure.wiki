@@ -107,7 +107,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 
 ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/0a92bfa4-24d3-44e0-8fe3-c74efae89afe)
 
-![image](https://github.com/FoxntaU/HireSecure/assets/140737499/35190b54-9bfd-4846-97b5-9eebab5d80d2)
+![image](https://github.com/FoxntaU/HireSecure/assets/140737499/2edcebe4-f770-464b-9e7a-58bd03295933)
 
 ![image](https://github.com/FoxntaU/HireSecure/assets/140737499/37f993df-5874-4a78-945e-20e3ecd1b1d4)
  
