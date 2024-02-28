@@ -12,7 +12,7 @@ Al integrar la verificación en múltiples canales, incluidos email, WhatsApp, r
 ## 1.2 Metodología y prácticas ágiles
 Hemos decidido utilizar el modelo de SCRUM, dado su “desarrollo basado en pruebas e integración continua” (Forsgren et al., 2018) puesto que nuestro proyecto requiere una constante integración con los múltiples sistemas que Magneto utiliza como medios de comunicación de sus vacantes para dar así una solución clara y concisa que requiere la empresa al problema presentado con la falta de una clara seguridad al contactar posibles candidatos. La manera en la que será utilizada es en cada sprint integrar el sistema desarrollado a un método de comunicación con los posibles interesados en las vacantes para así, al finalizar con cada sprint tener una retroalimentación de nuestro cliente sobre cómo mejorar en la siguiente integración y entender posibles requerimientos que no se hayan tenido en cuenta en la integración realizada.
 
-## 1.2. Personas y roles del proyecto
+## 1.2.1 Personas y roles del proyecto
 
 | Persona | Contacto | Rol |
 |-----------|-----------|-----------|
