@@ -1,6 +1,6 @@
 # Sección 1: Generalidades del proyecto
 
-## 1.1. Descripción del problema y su solución (software)
+## 1.1. Descripción del problema y su solución
 En el proceso de búsqueda de empleo, los candidatos pueden ser víctimas de fraudes y estafas en diversos canales de comunicación, como email, WhatsApp, redes sociales, SMS, llamadas, notificaciones de aplicaciones y notificaciones del navegador. Los estafadores se hacen pasar por reclutadores legítimos, como Magneto, para engañar a los solicitantes y obtener información personal o dinero de ellos.
 
 Para abordar esta problemática, se propone desarrollar una aplicación que utilice un enfoque de omnicanalidad. La aplicación, llamada Hire Secure, verificará la autenticidad de los canales de comunicación asociados con Magneto y otros reclutadores legítimos. Utilizando tecnologías como JWT para generar códigos de un solo uso y una base de datos de números reportados como estafa, Hire Secure permitirá a los usuarios verificar la identidad de los canales de comunicación de Magneto antes de interactuar con ellos.
@@ -26,7 +26,7 @@ Hemos decidido utilizar el modelo de SCRUM, dado su “desarrollo basado en prue
 ![image](https://github.com/FoxntaU/HireSecure/assets/104665457/feedd831-b727-44b2-84ef-2b109daa1b00)
 
 
-## 1.4. Descripción del proceso de interacción (Sebastian Herrera)
+## 1.4. Descripción del proceso de interacción 
 [Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) y demás diagramas UML y el esquema preconceptual para detallar las interacciones que realiza cada tipo de usuario con el sistema que se construirá. Recuerde tener en cuenta los diferentes tipos de usuarios (por ejemplo: el estudiante/empleado no tiene el mismo flujo de actividades que tendrá el administrador).
 Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza la interacción con el sistema hasta que la finaliza? Estos también son llamados escenarios de uso de la aplicación. Para este primer ejercicio puede pensar en los más comunes].
 
@@ -147,12 +147,12 @@ Se puede ver visualmente el progreso y la planificación del proyecto. Este tabl
 
 
 
-# Sección 4: Sprint Backlog (Todos)
+# Sección 4: Sprint Backlog 
 
 [Detalle las historias de usuario indicando sus condiciones de aceptación, el responsable dentro del equipo de desarrollo, las tareas puntuales que debe realizar para cumplir con cada historia de usuario. Adjunte una captura de pantalla del tablero trabajado, y también incluya el enlace para poder acceder a dicho tablero].
 
 [Al interior de cada historia de usuario del sprint se debe completar las condiciones de aceptación, los responsables, las fechas, etc. Condición de aceptación (Ejemplo): en caso de que el usuario no ingrese la información en un campo obligatorio, el sistema debe generar una alerta “Favor ingresar información válida en los campos obligatorios”, luego el usuario acepta el mensaje y en el formulario deben permanecer los datos previamente ingresados, resaltando con color rojo el primer campo obligatorio que está pendiente por llenar, y ubicándolo sobre este.]
 
-# Sección 5: Prototipos iniciales (Sebastian Herrera)
+# Sección 5: Prototipos iniciales
 
 [Comiencen con el diseño de pantallas para atender el flujo del proceso indicado en secciones anteriores. Por cada actividad identificada en el diagrama de procesos, presenten la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe registrarse la primera vez que ingresa al sistema, presente la pantalla de registro. Si luego el usuario debe reportar el ingreso, entonces muestre la pantalla para reportar el ingreso. Es posible usar herramientas para diseño de prototipos o mockups, como balsamiq].
