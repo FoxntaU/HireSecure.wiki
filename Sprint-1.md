@@ -1,4 +1,4 @@
-# Sección 1: Generalidades del proyecto
+# Sección 1: Generalidades Del Proyecto
 
 ## 1.1. Descripción del problema y su solución
 En el proceso de búsqueda de empleo, los candidatos pueden ser víctimas de fraudes y estafas en diversos canales de comunicación, como email, WhatsApp, redes sociales, SMS, llamadas, notificaciones de aplicaciones y notificaciones del navegador. Los estafadores se hacen pasar por reclutadores legítimos, como Magneto, para engañar a los solicitantes y obtener información personal o dinero de ellos.
@@ -43,7 +43,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 - Seguridad: Conjunto de medidas y acciones destinadas a proteger la información y los sistemas de una organización contra accesos no autorizados, daños o fraudes.
 - Verificación: Acción de confirmar la autenticidad o validez de algo, como la verificación de la identidad de un reclutador legítimo en el proceso de contratación.
 
-# Sección 2: Determinación de necesidades
+# Sección 2: Determinación De Necesidades
 
 ## 2.1. Recolección de información
 
@@ -125,7 +125,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
   A diferencia de HireSecure, este servicio está limitado a codigos QR que requieren la pocesion de un dispositivo con scanner, a demás no en todos los dispositivos se puede revisar el URL al que redirige lo cual añade otro metodo de posible fraude, en nuestro servicio, los codigos tienen el dominio verificado de nuestra plataforma visible en todo momento
 
 
-# Sección 3: Visión de Producto, User Story Mapping y backlog de producto
+# Sección 3: Visión De Producto, User Story Mapping Y Backlog De Producto
 
 ## 3.1. Visión de producto y User Story mapping 
 
@@ -153,7 +153,7 @@ Se puede ver visualmente el progreso y la planificación del proyecto. Este tabl
 
 [Al interior de cada historia de usuario del sprint se debe completar las condiciones de aceptación, los responsables, las fechas, etc. Condición de aceptación (Ejemplo): en caso de que el usuario no ingrese la información en un campo obligatorio, el sistema debe generar una alerta “Favor ingresar información válida en los campos obligatorios”, luego el usuario acepta el mensaje y en el formulario deben permanecer los datos previamente ingresados, resaltando con color rojo el primer campo obligatorio que está pendiente por llenar, y ubicándolo sobre este.]
 
-# Sección 5: Prototipos iniciales
+# Sección 5: Prototipos Iniciales
 
 [Comiencen con el diseño de pantallas para atender el flujo del proceso indicado en secciones anteriores. Por cada actividad identificada en el diagrama de procesos, presenten la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe registrarse la primera vez que ingresa al sistema, presente la pantalla de registro. Si luego el usuario debe reportar el ingreso, entonces muestre la pantalla para reportar el ingreso. Es posible usar herramientas para diseño de prototipos o mockups, como balsamiq].
 
