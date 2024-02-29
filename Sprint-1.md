@@ -22,8 +22,9 @@ Hemos decidido utilizar el modelo de SCRUM, dado su “desarrollo basado en prue
 | Nicolás José Sánchez Mendoza| nicosm2004@gmail.com | Desarrollador Backend |
 | Nicolás Tovar Almanza | ntovara@eafit.edu.co| Desarrollador Frontend |
 
-## 1.3. Público objetivo y contexto (ESTEBAN VILLA)
-[Realicen un diagrama de contexto incluyendo todas las personas que van a interactuar con el sistema; enuncien también los sistemas (hardware o software) con los que requiere interacción el sistema que se está construyendo. Para cada persona o sistema agregue una corta descripción de lo que harían en el sistema, por ejemplo, si fuera un sistema académico el área de admisiones se encargaría de configurar las entrevistas de admisión o fechas máxima de ingreso de calificaciones].
+## 1.3. Público objetivo y contexto
+![image](https://github.com/FoxntaU/HireSecure/assets/104665457/feedd831-b727-44b2-84ef-2b109daa1b00)
+
 
 ## 1.4. Descripción del proceso de interacción (Sebastian Herrera)
 [Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) y demás diagramas UML y el esquema preconceptual para detallar las interacciones que realiza cada tipo de usuario con el sistema que se construirá. Recuerde tener en cuenta los diferentes tipos de usuarios (por ejemplo: el estudiante/empleado no tiene el mismo flujo de actividades que tendrá el administrador).
