@@ -23,7 +23,7 @@ Hemos decidido utilizar el modelo de SCRUM, dado su “desarrollo basado en prue
 | Nicolás Tovar Almanza | ntovara@eafit.edu.co| Desarrollador Frontend |
 
 ## 1.3. Público objetivo y contexto
-![image](https://github.com/FoxntaU/HireSecure/assets/104665457/1a8d0936-8948-44b3-9242-b9a1aa6ea059)
+![image](https://github.com/FoxntaU/HireSecure/assets/104665457/feedd831-b727-44b2-84ef-2b109daa1b00)
 
 
 ## 1.4. Descripción del proceso de interacción 
@@ -156,3 +156,13 @@ Se puede ver visualmente el progreso y la planificación del proyecto. Este tabl
 # Sección 5: Prototipos iniciales
 
 [Comiencen con el diseño de pantallas para atender el flujo del proceso indicado en secciones anteriores. Por cada actividad identificada en el diagrama de procesos, presenten la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe registrarse la primera vez que ingresa al sistema, presente la pantalla de registro. Si luego el usuario debe reportar el ingreso, entonces muestre la pantalla para reportar el ingreso. Es posible usar herramientas para diseño de prototipos o mockups, como balsamiq].
+
+# Sección 6: Diagramas
+
+## Esquema Preconceptual
+
+![Esquema Preconceptual](https://github.com/FoxntaU/HireSecure/assets/140737499/cb71c79d-143e-4351-921e-bab740dbb991)
+
+## Diagrama De Clases
+
+![digrama de clases](https://github.com/FoxntaU/HireSecure/assets/140737499/4e3cbbe0-79c5-443f-8e19-0a4e417c79de)
