@@ -98,9 +98,32 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 | Conclusiones de la sesión |  La asignacion de tareas es importante para lograr hacer un entregable sin faltantes y dar cumplimiento a los estandares pedidos en el sprint | 
 | Información recopilada | Estimacion de fechas para cada tarea faltante con una fecha para la revision final del sprint | 
 
-## 2.2. Exploración de antecedentes y aplicaciones similares (Nicolas Sanchez)
+## 2.2. Exploración de antecedentes y aplicaciones similares
 
-[Identifiquen por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto. Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación de la que se está construyendo].
+- **[ScamDoc:](https://es.scamdoc.com)**
+
+  ![image](https://github.com/FoxntaU/HireSecure/assets/88642727/bc6e62c3-42ec-4413-b12f-a2a71a0adf63)
+
+  ScamDoc es un servicio que evalua el nivel de confianza de una identidad digital, uno de sus usos es detectar una direccion de correo fraudulenta. ScamDoc usa un servicio llamado ScamPredictor, un algoritmo basado en tecnicas de inteligencia artificial de clasificacion.
+
+  A diferencia de HireSecure, este servicio analiza partes publicas de este correo para hacer su prediccion, no cuenta con información adicional como información verificada del autor o un codigo seguro que evite impersonar un correo legitimo y está limitado a correos electronicos.
+
+- **[Ministerio del trabajo:](https://www.mintrabajo.gov.co/ofertas-fraudulentas)**
+
+  ![image](https://github.com/FoxntaU/HireSecure/assets/88642727/f9d4ed19-afa3-46aa-8c8a-76e9035d8b63)
+
+  Ministerio del trabajo es una empresa gubernamental colombiana que busca generar empleos de calidad -con derechos a la protección social-, esto por supuesto incluye el reporte y la accion contra oportunidades laborales fraudulentas.
+
+  A diferencia de HireSecure, al ser una entidad para casos generales, no tiene acceso directo a información relevante al caso, por lo que la toma de alguna accion puede ser tardía, en nuestro servicio, al estar afiliado con multiples empresas colombianas, podemos acceder y verificar la información necesaria para procesar el caso de forma rapida para así evitar más victimas, a demas de facilitar la verificación por parte del usuario para evitar que caigan victimas en primer lugar.
+
+- **[QRCodeMonkey:](https://www.qrcode-monkey.com)**
+
+  ![image](https://github.com/FoxntaU/HireSecure/assets/88642727/dd56a5e2-0722-4dd4-9762-67616192ced6)
+
+  QRCode Monkey es un generador de codigos QR usado para generar codigos unicos que permiten la redireccion a contenido en paginas externas.
+
+  A diferencia de HireSecure, este servicio está limitado a codigos QR que requieren la pocesion de un dispositivo con scanner, a demás no en todos los dispositivos se puede revisar el URL al que redirige lo cual añade otro metodo de posible fraude, en nuestro servicio, los codigos tienen el dominio verificado de nuestra plataforma visible en todo momento
+
 
 # Sección 3: Visión de Producto, User Story Mapping y backlog de producto
 
