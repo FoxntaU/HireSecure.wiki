@@ -72,7 +72,6 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 | Encuentro |Sesión # 003, Fecha: 21/02/2024 |
 |-----------|-----------|
 | Descripción de la técnica usada| Reunión presencial |
-| Evidencias de realización de la sesión|   |
 | Participantes de la sesión| Sebastian Herrera Beleño, Carlos Esteban Villa Jimenez, Nicolás Tovar Almanza y Nicolás José Sánchez Mendoza  |
 | Temas tratados| Definición de la estructura y metodología para la creación del User Story Mapping, incluyendo la identificación de roles de usuario, acciones clave y objetivos del sistema. Se discutieron las herramientas a utilizar para la elaboración del mapa de historias de usuario. |
 | Conflictos presentados | Durante la sesión surgieron discrepancias en la definición de las épicas, usuarios de la problemática, actividades y tareas que formarían parte del User Story Mapping. Se generó un debate constructivo para llegar a un consenso sobre estos aspectos. | 
