@@ -110,7 +110,7 @@ Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza
 
 - **[Ministerio del trabajo:](https://www.mintrabajo.gov.co/ofertas-fraudulentas)**
 
-  ![image](https://github.com/FoxntaU/HireSecure/assets/88642727/f9d4ed19-afa3-46aa-8c8a-76e9035d8b63)
+![image](https://github.com/FoxntaU/HireSecure/assets/140737499/e2d4996b-0398-403e-87c1-1c533fc8ff54)
 
   Ministerio del trabajo es una empresa gubernamental colombiana que busca generar empleos de calidad -con derechos a la protección social-, esto por supuesto incluye el reporte y la accion contra oportunidades laborales fraudulentas.
 
