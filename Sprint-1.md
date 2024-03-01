@@ -155,10 +155,10 @@ Se puede ver visualmente el progreso y la planificación del proyecto. Este tabl
 
 # Sección 4: Sprint Backlog 
 
-[Detalle las historias de usuario indicando sus condiciones de aceptación, el responsable dentro del equipo de desarrollo, las tareas puntuales que debe realizar para cumplir con cada historia de usuario. Adjunte una captura de pantalla del tablero trabajado, y también incluya el enlace para poder acceder a dicho tablero].
+![image](https://github.com/FoxntaU/HireSecure/assets/140737499/fba65829-be8a-4241-9bc4-6ac8d5b77de3)
 
-[Al interior de cada historia de usuario del sprint se debe completar las condiciones de aceptación, los responsables, las fechas, etc. Condición de aceptación (Ejemplo): en caso de que el usuario no ingrese la información en un campo obligatorio, el sistema debe generar una alerta “Favor ingresar información válida en los campos obligatorios”, luego el usuario acepta el mensaje y en el formulario deben permanecer los datos previamente ingresados, resaltando con color rojo el primer campo obligatorio que está pendiente por llenar, y ubicándolo sobre este.]
-
+![image](https://github.com/FoxntaU/HireSecure/assets/140737499/b2fbe368-c3c6-4b84-9edd-23cd60daef87)
+https://github.com/users/FoxntaU/projects/1/views/1?visibleFields=%5B%22Title%22%2C%22Status%22%2C%22Labels%22%2C%22Assignees%22%2C80608813%5D
 # Sección 5: Prototipos Iniciales
 
 [Comiencen con el diseño de pantallas para atender el flujo del proceso indicado en secciones anteriores. Por cada actividad identificada en el diagrama de procesos, presenten la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe registrarse la primera vez que ingresa al sistema, presente la pantalla de registro. Si luego el usuario debe reportar el ingreso, entonces muestre la pantalla para reportar el ingreso. Es posible usar herramientas para diseño de prototipos o mockups, como balsamiq].
