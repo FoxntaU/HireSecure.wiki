@@ -37,6 +37,9 @@ Hemos decidido utilizar el modelo de SCRUM, dado su “desarrollo basado en prue
 
 ![digrama de clases](https://github.com/FoxntaU/HireSecure/assets/140737499/4e3cbbe0-79c5-443f-8e19-0a4e417c79de)
 
+## Diagrama De Casos de Uso
+![UseCases drawio](https://github.com/FoxntaU/HireSecure/assets/39771116/87833e27-0a92-403f-bb94-f14ca8a19524)
+
 
 ## 1.5. Glosario de Términos
 - Plataforma de empleo: Un servicio en línea diseñado para conectar a empresas y empleadores con personas que buscan empleo, estas plataformas ofrecen una amplia gama de herramientas y funciones para facilitar la búsqueda y aplicación de empleo, como la publicación de ofertas laborales, la creación de perfiles profesionales, la comunicación entre empleadores y candidatos, y la gestión de procesos de contratación.
