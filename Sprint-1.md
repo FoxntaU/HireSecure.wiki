@@ -23,7 +23,8 @@ Hemos decidido utilizar el modelo de SCRUM, dado su “desarrollo basado en prue
 | Nicolás Tovar Almanza | ntovara@eafit.edu.co| Desarrollador Frontend |
 
 ## 1.3. Público objetivo y contexto
-![image](https://github.com/FoxntaU/HireSecure/assets/104665457/feedd831-b727-44b2-84ef-2b109daa1b00)
+![Diagrama de Context](https://github.com/FoxntaU/HireSecure/assets/140737499/be7e75e9-13cb-4c24-9e29-40114360a5b8)
+
 
 
 ## 1.4. Descripción del proceso de interacción 
