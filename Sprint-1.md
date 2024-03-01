@@ -28,6 +28,15 @@ Hemos decidido utilizar el modelo de SCRUM, dado su “desarrollo basado en prue
 
 
 ## 1.4. Descripción del proceso de interacción 
+
+## Esquema Preconceptual
+
+![Esquema Preconceptual](https://github.com/FoxntaU/HireSecure/assets/140737499/cb71c79d-143e-4351-921e-bab740dbb991)
+
+## Diagrama De Clases
+
+![digrama de clases](https://github.com/FoxntaU/HireSecure/assets/140737499/4e3cbbe0-79c5-443f-8e19-0a4e417c79de)
+
 [Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) y demás diagramas UML y el esquema preconceptual para detallar las interacciones que realiza cada tipo de usuario con el sistema que se construirá. Recuerde tener en cuenta los diferentes tipos de usuarios (por ejemplo: el estudiante/empleado no tiene el mismo flujo de actividades que tendrá el administrador).
 Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza la interacción con el sistema hasta que la finaliza? Estos también son llamados escenarios de uso de la aplicación. Para este primer ejercicio puede pensar en los más comunes].
 
@@ -156,12 +165,5 @@ Se puede ver visualmente el progreso y la planificación del proyecto. Este tabl
 
 [Comiencen con el diseño de pantallas para atender el flujo del proceso indicado en secciones anteriores. Por cada actividad identificada en el diagrama de procesos, presenten la pantalla que apoyaría esta actividad. Por ejemplo: si el usuario debe registrarse la primera vez que ingresa al sistema, presente la pantalla de registro. Si luego el usuario debe reportar el ingreso, entonces muestre la pantalla para reportar el ingreso. Es posible usar herramientas para diseño de prototipos o mockups, como balsamiq].
 
-# Sección 6: Diagramas
 
-## Esquema Preconceptual
 
-![Esquema Preconceptual](https://github.com/FoxntaU/HireSecure/assets/140737499/cb71c79d-143e-4351-921e-bab740dbb991)
-
-## Diagrama De Clases
-
-![digrama de clases](https://github.com/FoxntaU/HireSecure/assets/140737499/4e3cbbe0-79c5-443f-8e19-0a4e417c79de)
