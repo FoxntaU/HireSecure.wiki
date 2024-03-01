@@ -37,8 +37,6 @@ Hemos decidido utilizar el modelo de SCRUM, dado su “desarrollo basado en prue
 
 ![digrama de clases](https://github.com/FoxntaU/HireSecure/assets/140737499/4e3cbbe0-79c5-443f-8e19-0a4e417c79de)
 
-[Realicen un diagrama de flujo, user journey, diagrama de casos de uso (UML) y demás diagramas UML y el esquema preconceptual para detallar las interacciones que realiza cada tipo de usuario con el sistema que se construirá. Recuerde tener en cuenta los diferentes tipos de usuarios (por ejemplo: el estudiante/empleado no tiene el mismo flujo de actividades que tendrá el administrador).
-Resuelva preguntas como: ¿cuál es el paso a paso desde que el usuario comienza la interacción con el sistema hasta que la finaliza? Estos también son llamados escenarios de uso de la aplicación. Para este primer ejercicio puede pensar en los más comunes].
 
 ## 1.5. Glosario de Términos
 - Plataforma de empleo: Un servicio en línea diseñado para conectar a empresas y empleadores con personas que buscan empleo, estas plataformas ofrecen una amplia gama de herramientas y funciones para facilitar la búsqueda y aplicación de empleo, como la publicación de ofertas laborales, la creación de perfiles profesionales, la comunicación entre empleadores y candidatos, y la gestión de procesos de contratación.
